@@ -16,3 +16,6 @@ find isolated builders with aligned values. auto-discovers humans on github, mas
 
 ### ankerctl
 control and monitor ankermake 3d printers via ankerctl.
+
+### wyoming-chatterbox
+wyoming protocol server for chatterbox tts with voice cloning. clone any voice with a 10-30 second sample. requires nvidia gpu.
